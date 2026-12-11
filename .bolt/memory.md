@@ -2,26 +2,26 @@
 
 ## Product intent & audience
 
-- Static café website ("LÉ VANTAGE") — informational/marketing site, no build-heavy framework.
-- Site lives in a `Le Vantage` subfolder, not at repo root.
+- Static café website ("LÉ VANTAGE") — informational/marketing site; now lives at project root (moved from `Le Vantage/` subfolder).
+- Includes site page, styles, scripts, photos, plus auxiliary files (header rules file, robots.txt, readme).
 
 ## Brand personality & voice
 
-- Café brand identity; no other voice details inferred yet.
+- Café brand identity; no further voice details inferred yet.
 
 ## Visual design & UX direction
 
-- Multi-page static site with photos and scripts (per folder contents); single entry point via root `index.html` redirect to the café page.
+- Multi-page static site with photos and scripts; no redirect page — root serves the café site directly.
 
 ## Decisions, constraints & rationale
 
-- No root `package.json` existed (npm failed initially); added a minimal one with a start script using Vite pointed at `Le Vantage/`.
-- Added `serve.json` so `npx serve .` also serves the site correctly from the subfolder.
-- Added root `index.html` that redirects to the café site so any preview path lands on LÉ VANTAGE.
-- Terminal hook blocks commands referencing the dev server — verify changes via builds/installs, not by running the dev server directly.
-- Prefer not to modify the site itself (`Le Vantage/` contents) when fixing infra/preview issues.
+- Migrated all site files from `Le Vantage/` subfolder to repo root; removed the old subfolder and the temporary root redirect `index.html`.
+- `package.json` scripts include `"dev": "vite"` and `"build": "vite build"`; build verified working from the new root layout.
+- `serve.json` updated so `npx serve .` serves the site from root.
+- Terminal hook blocks long-running dev-server commands — verify via builds/installs, not by running `npm run dev` directly.
+- Avoid modifying site content when addressing infra/preview issues.
 
 ## Open questions & assumptions
 
-- Assumption: the subfolder's `index.html` is the intended landing page.
-- Not yet known: exact page structure, styling approach, or whether any build pipeline is wanted for the site itself.
+- Not yet known: exact page structure, styling approach, or whether a build pipeline is desired for the site itself.
+- Assumption: root layout is the preferred structure going forward (per user request).
