@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data:; media-src 'self'; style-src 'self' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; script-src 'self'; connect-src 'self'; base-uri 'self'; form-action 'self'">
+<!-- Note: frame-ancestors (clickjacking protection) can only be enforced via an
+     HTTP response header, not this <meta> tag — it's set for real in _headers,
+     which Netlify and Cloudflare Pages honor. See README.md. -->
+<title>LÉ VANTAGE — Café Bar</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Oswald:wght@400;500;600;700&family=Caveat:wght@500;600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" crossorigin href="/assets/index-DOiLzPcO.css">
+</head>
+<body>
+
+  <!-- INTRO -->
+  <div class="intro" id="intro">
+    <div class="intro-glow"></div>
+    <img class="intro-logo" src="/assets/logo-cinema-DcA7fjtt.png" alt="LÉ VANTAGE Café Bar">
+    <div class="intro-rule"></div>
+    <div class="intro-hint">Tap to enter</div>
+  </div>
+
+  <nav class="nav" id="nav">
+    <a href="#" class="nav-logo"><img src="/assets/logo_light_clean-DAUBEARE.png" alt="LÉ VANTAGE"></a>
+    <div class="nav-links">
+      <a href="#space">The Space</a>
+      <a href="#food">Food &amp; Drinks</a>
+      <a href="#menu">Menu</a>
+      <a href="#experience">Experience</a>
+      <a href="#visit">Visit</a>
+    </div>
+    <button class="nav-burger" id="burger" aria-label="Open menu" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+  </nav>
+
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Photo viewer">
+    <button class="lb-close" id="lbClose" aria-label="Close photo viewer">&times;</button>
+    <button class="lb-nav lb-prev" id="lbPrev" aria-label="Previous photograph">&#8249;</button>
+    <button class="lb-nav lb-next" id="lbNext" aria-label="Next photograph">&#8250;</button>
+    <figure class="lb-figure">
+      <img id="lbImg" alt="">
+      <figcaption id="lbCap"></figcaption>
+      <div class="lb-count" id="lbCount"></div>
+    </figure>
+  </div>
+
+  <div class="mobile-nav" id="mobileNav">
+    <a href="#space">The Space</a>
+    <a href="#food">Food &amp; Drinks</a>
+    <a href="#menu">Menu</a>
+    <a href="#experience">Experience</a>
+    <a href="#visit">Visit</a>
+  </div>
+
+  <!-- HERO -->
+  <section class="hero" id="hero">
+    <div class="hero-bg" id="heroBg"></div>
+    <div class="hero-glow"></div>
+    <div class="hero-content">
+      <img class="hero-logo" src="/assets/logo_light_clean-DAUBEARE.png" alt="LÉ VANTAGE Café Bar">
+      <p class="hero-tagline">Mornings that move slowly. Evenings that gather around warm light.</p>
+      <a href="#menu" class="hero-cta"><span>Enter the Café</span></a>
+    </div>
+    <div class="hero-float tilt" id="tiltCard">
+      <img src="/assets/arch-night-DBl_dFeM.jpg" alt="The illuminated archway entrance at LÉ VANTAGE by night">
+      <div class="hero-float-cap">the arrival</div>
+    </div>
+    <div class="scroll-cue"><span class="line"></span>Scroll to enter</div>
+  </section>
+
+  <!-- TICKER -->
+  <div class="ticker-wrap"><div class="ticker" id="ticker"></div></div>
+
+  <!-- THE SPACE -->
+  <section class="space-section section-pad" id="space">
+    <div class="section-head reveal">
+      <span class="eyebrow">The space</span>
+      <h2 class="h2 serif">Textured plaster, dark timber,<br>and a courtyard that forgets what city it's in.</h2>
+      <p>A walk through LÉ VANTAGE, told in photographs — not renderings.</p>
+    </div>
+    <div class="space-grid reveal-scale">
+      <div class="space-item si-1"><img src="/assets/arch-night-DBl_dFeM.jpg" alt="Illuminated white archway entrance at night" loading="lazy"><span class="cap">the archway</span></div>
+      <div class="space-item si-2"><img src="/assets/fireplace-arch-BKzAyhFJ.jpg" alt="Sunlit window sill with a lamp and trailing plant" loading="lazy"><span class="cap">morning light</span></div>
+      <div class="space-item si-3"><img src="/assets/corner-night-CobiRva4.jpg" alt="Quiet corner table lit by string lights at night" loading="lazy"><span class="cap">a quiet corner</span></div>
+      <div class="space-item si-4"><img src="/assets/fountain-BQ8RQEQq.jpg" alt="Stone fountain in the courtyard greenery" loading="lazy"><span class="cap">the courtyard</span></div>
+      <div class="space-item si-5"><img src="/assets/bakery-case-BM-nBV5i.jpg" alt="Warmly lit bakery display case" loading="lazy"><span class="cap">the counter</span></div>
+      <div class="space-item si-6"><img src="/assets/story-xm_A93Tm.jpg" alt="Fireplace corner beneath a vintage chandelier" loading="lazy"><span class="cap">by the fire</span></div>
+      <div class="space-item si-7"><img src="/assets/facade-day-BRwtFlOt.jpg" alt="LÉ VANTAGE facade in daylight with palms and bougainvillea" loading="lazy"><span class="cap">by day</span></div>
+      <div class="space-item si-8"><img src="/assets/courtyard-P6u-oYEX.jpg" alt="Outdoor courtyard seating under umbrellas" loading="lazy"><span class="cap">the terrace</span></div>
+      <div class="space-item si-9"><img src="/assets/hero-DrYbuUbt.jpg" alt="LÉ VANTAGE building at dusk" loading="lazy"><span class="cap">dusk</span></div>
+    </div>
+    <p class="gallery-hint">Click any photograph to view it larger</p>
+  </section>
+
+  <!-- FOOD -->
+  <section class="food-section section-pad" id="food">
+    <div class="section-head reveal">
+      <span class="eyebrow">On the table</span>
+      <h2 class="h2 serif">Real plates. Real photographs.</h2>
+      <p>Everything shown here has actually been served at LÉ VANTAGE.</p>
+    </div>
+    <figure class="food-hero reveal">
+      <img src="/assets/pizza-flatlay-Drkj9puu.jpg" alt="Wood-fired pizzas with a latte and cold brew on the table" loading="lazy">
+      <figcaption class="food-hero-cap">flatbreads &amp; coffee, on the terrace table</figcaption>
+    </figure>
+    <div class="food-grid reveal">
+      <figure class="food-card tall"><img src="/assets/lamb-shank-6DMuPaZ2.jpg" alt="Braised lamb shank with mash and a burger platter" loading="lazy"><figcaption>lamb shank &amp; the burger board</figcaption></figure>
+      <figure class="food-card"><img src="/assets/mezze-_mePQErf.jpg" alt="Grilled pita mezze platter with hummus and pickles" loading="lazy"><figcaption>the mezze platter</figcaption></figure>
+      <figure class="food-card"><img src="/assets/onion-rings-NTYmMOZC.jpg" alt="Crisp fried onion rings with two dips" loading="lazy"><figcaption>onion rings</figcaption></figure>
+      <figure class="food-card"><img src="/assets/burger-beer-CsqB25X6.jpg" alt="Burger and fries with a cold beer" loading="lazy"><figcaption>burger &amp; a cold one</figcaption></figure>
+      <figure class="food-card"><img src="/assets/desserts-BRj8fTHj.jpg" alt="Cheesecake slice with berry compote" loading="lazy"><figcaption>cheesecake</figcaption></figure>
+      <figure class="food-card"><img src="/assets/eats-Cx2VgybQ.jpg" alt="Chicken wings and crispy fingers with dips" loading="lazy"><figcaption>wings &amp; fingers</figcaption></figure>
+      <figure class="food-card"><img src="/assets/sandwiches-DeFnuM_m.jpg" alt="Grilled sandwich with fries" loading="lazy"><figcaption>from the sandwich menu</figcaption></figure>
+      <figure class="food-card"><img src="/assets/apps-gUMGPxo4.jpg" alt="Grilled chicken with mash and roasted vegetables" loading="lazy"><figcaption>grilled chicken plate</figcaption></figure>
+    </div>
+  </section>
+
+  <!-- DRINKS -->
+  <section class="drinks-section section-pad" id="drinks">
+    <div class="section-head reveal">
+      <span class="eyebrow">At the bar</span>
+      <h2 class="h2 serif">Coffee by morning, cocktails by dusk.</h2>
+      <p>Swipe through what's actually being poured.</p>
+    </div>
+    <div class="drinks-rail reveal">
+      <div class="drink-card"><div class="ph"><img src="/assets/coffee-BPgD_vMd.jpg" alt="Irish coffee in a glass mug" loading="lazy"></div><div class="name">Irish Coffee</div><div class="desc">Jameson, espresso, cream</div></div>
+      <div class="drink-card"><div class="ph"><img src="/assets/mocktails-flatlay-CcYNI6RZ.jpg" alt="Mocktails and iced coffee on the table" loading="lazy"></div><div class="name">Mocktails</div><div class="desc">Fresh-pressed, table-side</div></div>
+      <div class="drink-card"><div class="ph"><img src="/assets/drinks-CceMcrtb.jpg" alt="Red wine and a mocktail glass" loading="lazy"></div><div class="name">Wine &amp; Spritz</div><div class="desc">From the evening list</div></div>
+      <div class="drink-card"><div class="ph"><img src="/assets/milkshakes-BQfMC3Wv.jpg" alt="Strawberry and classic milkshakes" loading="lazy"></div><div class="name">Milkshakes</div><div class="desc">Strawberry &amp; classic</div></div>
+      <div class="drink-card"><div class="ph"><img src="/assets/cocoa-Dtld_U4z.jpg" alt="Hot chocolate with toasted marshmallow" loading="lazy"></div><div class="name">Hot Chocolate</div><div class="desc">Marshmallow fluff, homemade</div></div>
+      <div class="drink-card"><div class="ph"><img src="/assets/frappe-D2RLjW-i.jpg" alt="Iced chocolate frappe with whipped cream" loading="lazy"></div><div class="name">Choco Frappé</div><div class="desc">Iced, whipped cream</div></div>
+    </div>
+    <div class="drinks-hint">← swipe →</div>
+  </section>
+
+  <!-- MENU -->
+  <section class="menu-section" id="menu">
+    <div class="section-head reveal">
+      <span class="eyebrow">The menu</span>
+      <h2 class="h2 serif">Pick a page, then linger.</h2>
+      <p>Pulled straight from our menu — items and prices exactly as printed.</p>
+    </div>
+    <div class="tabs" id="tabs" role="tablist" aria-label="Menu categories"></div>
+    <div class="menu-stage" id="stage"></div>
+  </section>
+
+  <!-- EXPERIENCE -->
+  <section class="exp-section section-pad" id="experience">
+    <div class="section-head reveal">
+      <span class="eyebrow">The experience</span>
+      <h2 class="h2 serif">What to expect when you visit.</h2>
+      <p>Straight from our own listing — nothing added.</p>
+    </div>
+    <div class="exp-grid reveal" id="expGrid"></div>
+  </section>
+
+  <!-- VISIT -->
+  <!--
+    Contact info below is sourced from the café's own listing
+    (levantagecafebar.com/contact) and matches independent public
+    directories (LBB, District.in, Justdial, Mappls). If it ever
+    changes, update it here AND in assets/js/data.js (CONFIG), which
+    documents the same values for reference.
+  -->
+  <section class="visit reveal" id="visit">
+    <div class="visit-bg"></div>
+    <div class="visit-content">
+      <span class="eyebrow">Come find us</span>
+      <h2 class="h2 serif">Jubilee Hills, Hyderabad</h2>
+      <div class="section-head section-head--tight"><p>Reservations recommended for brunch, lunch and dinner.</p></div>
+      <div class="visit-buttons">
+        <button type="button" class="visit-btn primary" id="reserveBtn">Reserve a Table</button>
+        <a href="https://www.google.com/maps/dir/?api=1&destination=L%C3%89%20VANTAGE%20Caf%C3%A9%20Bar%2C%20197%20Road%20No%2013%2C%20Jubilee%20Hills%2C%20Hyderabad%2C%20Telangana%20500033" target="_blank" rel="noopener noreferrer" class="visit-btn">Get Directions</a>
+        <a href="tel:+919121191782" class="visit-btn">Call +91 91211 91782</a>
+        <a href="#menu" class="visit-btn">See the Menu</a>
+      </div>
+      <div class="visit-address">197/A &amp; 197, Road No 13, Jubilee Hills, Hyderabad, Telangana 500033</div>
+      <div class="visit-note">Outdoor &amp; rooftop seating · Private dining room · Dog-friendly</div>
+    </div>
+  </section>
+
+  <footer>
+    <div class="foot-top">
+      <div class="foot-logo"><img src="/assets/logo_light_clean-DAUBEARE.png" alt="LÉ VANTAGE"></div>
+      <div class="foot-links">
+        <a href="#space">The Space</a>
+        <a href="#food">Food &amp; Drinks</a>
+        <a href="#menu">Menu</a>
+        <a href="#visit">Visit</a>
+      </div>
+    </div>
+    <div class="foot-close">Stay a little longer.</div>
+  </footer>
+
+  <!-- RESERVATION MODAL -->
+  <div class="reservation-modal" id="reservationModal" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="reservationTitle">
+    <div class="reservation-backdrop" data-reserve-close></div>
+    <div class="reservation-card">
+      <button class="reservation-close" type="button" aria-label="Close reservation form" data-reserve-close>×</button>
+      <div class="reservation-form-wrap" id="reservationFormWrap">
+        <span class="eyebrow">Reserve your table</span>
+        <h2 class="h2 serif" id="reservationTitle">We'll save you a seat.</h2>
+        <p class="reservation-copy">Send a reservation request via WhatsApp and we’ll confirm your table.</p>
+        <form id="reservationForm" novalidate>
+          <div class="reservation-grid">
+            <label>Full Name<input name="name" type="text" autocomplete="name" required maxlength="80"></label>
+            <label>Phone Number<input name="phone" type="tel" autocomplete="tel" inputmode="tel" required maxlength="25"></label>
+            <label>Reservation Date<input name="date" type="date" required></label>
+            <label>Preferred Time<input name="time" type="time" required></label>
+            <label>Guests<select name="guests" required><option value="">Select</option><option>1</option><option>2</option><option>3</option><option>4</option><option>5</option><option>6</option><option>7+</option></select></label>
+            <label>Seating Preference<select name="seating"><option>No Preference</option><option>Indoor</option><option>Outdoor</option><option>Rooftop</option></select></label>
+          </div>
+          <label class="reservation-full">Special Requests <span>(optional)</span><textarea name="requests" maxlength="500" rows="3" placeholder="Celebration, accessibility needs, or anything else"></textarea></label>
+          <p class="reservation-error" id="reservationError" aria-live="polite"></p>
+          <button class="reservation-submit" type="submit">Prepare Reservation Request</button>
+          <p class="reservation-privacy">Your details are not stored by this website.</p>
+        </form>
+      </div>
+      <div class="reservation-success" id="reservationSuccess" hidden>
+        <span class="eyebrow">Almost there</span><h2 class="h2 serif">Reservation request ready.</h2>
+        <p id="reservationSummary"></p>
+        <a class="reservation-call" id="reservationWhatsApp" href="#" target="_blank" rel="noopener">Send Reservation Request on WhatsApp</a>
+        <button type="button" class="reservation-back" id="reservationBack">Edit Request</button>
+      </div>
+    </div>
+  </div>
+
+<script src="assets/js/data.js"></script>
+<script src="assets/js/main.js"></script>
+</body>
+</html>
