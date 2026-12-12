@@ -1,113 +1,210 @@
-# LÉ VANTAGE Café Bar — Website
+# 🍸 Le Vantage — Café Bar Website
 
-A static, dependency-free website. No build step, no backend, no
-database, no accounts required to run or edit it.
+> **A place to unwind. An experience to remember.**
 
-## Project structure
+Le Vantage is a modern, responsive café and bar website concept designed to showcase food, drinks, ambience, and dining experiences through an elegant digital interface.
 
-```
-index.html              Page markup only
-assets/css/style.css    All styling
-assets/js/data.js       Editable content: business info, menu, amenities
-assets/js/main.js       Page behavior (intro, nav, menu tabs, gallery lightbox, etc.)
-assets/*.jpg/.png/.mp4  Photography, logo, and video assets
-_headers                Security headers (Netlify / Cloudflare Pages)
-robots.txt              Basic crawler policy
-```
+The website combines editorial photography, interactive menu browsing, venue discovery, and a WhatsApp-powered table reservation experience to create a smooth journey from exploring the café to requesting a reservation.
 
-## Making everyday edits
+## 🌐 Live Demo
 
-**You will almost never need to touch `main.js` or `style.css`.**
+**[Visit Le Vantage — Café Bar](https://veerabhadrareddy31-l-2yum.bolt.host)**
 
-- **Phone number, address, Google Maps link:** edit the `CONFIG` object
-  at the top of `assets/js/data.js`, *and* update the matching values in
-  the Visit section of `index.html` (the Directions/Call buttons are
-  hardcoded there on purpose, so they keep working even if JavaScript
-  fails to load — see comment above the Visit section in `index.html`).
-- **Menu items, categories, prices:** edit the `MENU` array in
-  `assets/js/data.js`. Each category is `{ id, label, photo, alt, items }`;
-  each item is `{ n: name, note: optional description, p: price }`.
-  Add or remove categories/items freely — the tabs and layout update
-  automatically.
-- **Amenities ticker / "The Experience" grid:** edit the `AMENITIES`
-  and `EXPERIENCE` arrays in the same file.
-- **Photos:** swap files in `assets/`, keeping the same filename, or
-  add a new file and update the relevant `src`/`photo` reference.
+---
 
-## Deployment (static hosting — no server required)
+## ✨ Features
 
-Any static host works since everything is relative paths and plain
-files. Three good free options:
+### 📸 1. The Space — Visual Gallery
 
-### GitHub Pages
-1. Push this folder to a GitHub repository.
-2. Repo Settings → Pages → set source to your main branch (root).
-3. Note: GitHub Pages does **not** support the `_headers` file or
-   custom HTTP response headers. The site will still work correctly,
-   but the extra security headers described below won't be applied.
-   Use Netlify or Cloudflare Pages if those matter for your use case.
+- Editorial-style multi-photo gallery.
+- Showcases the café's architecture and atmosphere.
+- Dedicated visual sections featuring:
+  - The Archway
+  - Morning Light
+  - The Courtyard
+  - The Counter
+  - By the Fire
+  - A Quiet Corner
+  - By Day
+  - The Terrace
+  - Dusk
+- Interactive lightbox for viewing photographs in a larger format.
 
-### Netlify
-1. Drag-and-drop this folder into Netlify, or connect the repo.
-2. No build command needed — publish directory is the project root.
-3. `_headers` is picked up automatically.
+### 🍽️ 2. Food & Drinks Showcase
 
-### Cloudflare Pages
-1. Connect the repo, or upload the folder directly.
-2. No build command needed — output directory is the project root.
-3. `_headers` is picked up automatically.
+- Editorial food photography layout.
+- Dedicated food presentation sections featuring:
+  - Lamb Shank & The Burger Board
+  - Burger & A Cold One
+  - Cheesecake
+  - Wings & Fingers
+  - Sandwich Menu
+  - Grilled Chicken Plate
+- Horizontal swipeable drinks carousel.
 
-All asset references use relative paths (`assets/...`, no leading
-slash), so the site works correctly whether it's served from a domain
-root or a sub-path (e.g. `username.github.io/repo-name/`).
+**Drinks categories:**
+- Cocktails
+- Wine & Spritz
+- Milkshakes
+- Hot Chocolate
+- Choco Frappé
 
-## Security notes (realistic scope for a static site)
+### 📖 3. Interactive Food Menu
 
-- No API keys, secrets, tokens, or credentials are used or stored
-  anywhere in this project. The Google Maps "Directions" link uses
-  Google's key-free URL scheme (`google.com/maps/dir/?api=1&destination=...`),
-  not the Maps JavaScript/Places API.
-- No third-party scripts are loaded except Google Fonts (fonts +
-  stylesheet only — no tracking).
-- All external links use `rel="noopener noreferrer"`.
-- A `Content-Security-Policy` is set both as a `<meta>` tag (works on
-  any host, including GitHub Pages) and as a real HTTP header via
-  `_headers` (Netlify/Cloudflare Pages only — HTTP headers are
-  stronger than the meta-tag equivalent, e.g. `frame-ancestors` only
-  takes effect as a header).
-- `_headers` also sets `X-Frame-Options: DENY` (clickjacking),
-  `X-Content-Type-Options: nosniff` (MIME-sniffing), and a restrictive
-  `Permissions-Policy`.
-- There is no dynamic HTML built from visitor input anywhere in this
-  codebase — the only `innerHTML` usage renders the fixed arrays in
-  `data.js`, which are static content the site owner controls, not
-  user input.
-- This is a static informational site: no login system, no user
-  accounts, and no server-side component, so there is no realistic
-  attack surface for authentication bypass, SQL injection, etc. Please
-  don't add a backend/auth system unless the site's purpose actually
-  changes to require one.
+A category-based menu browsing experience with interactive filters.
 
-No claim of "military-grade" or absolute security is made or implied —
-this is a sensible, realistic hardening pass for a static brochure
-site, not a guarantee against all possible threats.
+**Menu categories:**
+- Coffee
+- Cold Brew
+- Tea & Kombucha
+- Plates
+- Salads
+- Sandwiches
+- Desserts
 
-## Privacy & compliance
+**Features:**
+- Interactive category switching.
+- Food and dish photography.
+- Menu item details.
+- Displayed pricing.
+- Easy menu navigation.
 
-Current state: **no analytics, no tracking, no cookies, no forms, no
-personal data collection of any kind.** The only browser storage used
-is a single first-party `sessionStorage` flag (`lv_intro_seen`) that
-skips the intro animation on repeat visits within the same tab
-session — it holds no personal data and isn't shared anywhere.
+### 🪑 4. Experience & Venue Information
 
-**If a contact form, newsletter signup, reservation system, or
-analytics tool is added in the future:**
-- A privacy notice describing what's collected and why will be needed.
-- Consent (e.g. a cookie banner) will likely be required depending on
-  what's added and which regions your visitors are in.
-- Any submitted data must be validated and sanitized server-side, not
-  just in the browser.
-- Collect the minimum data necessary for the feature to work.
-- Do not state or imply legal compliance (e.g. "GDPR compliant") until
-  it has actually been reviewed — this document does not make that
-  claim, and neither should the live site, until it's true.
+A four-column venue guide introducing the café's overall experience.
+
+- **Atmosphere** — The overall ambience.
+- **Seating** — Available seating experiences.
+- **On the Line** — Food and drink experience.
+- **Good to Know** — Useful visitor information.
+
+### 📍 5. Location & Visit Integration
+
+A dedicated visit section with café location and direct customer action buttons.
+
+**Location:**
+
+187/A & 187, Road No. 13,  
+Jubilee Hills, Hyderabad, Telangana.
+
+**Available actions:**
+- **Reserve a Table** — Opens the reservation experience.
+- **Get Directions** — Opens Google Maps directions to Le Vantage Café Bar.
+- **Call** — Direct phone calling using a `tel:` link.
+- **See the Menu** — Navigates to the food menu.
+
+**Contact:** +91 91211 91782
+
+### 💬 6. WhatsApp Table Reservation System
+
+One of the key interactive features of the project.
+
+A two-step reservation modal collects customer information and prepares a structured WhatsApp booking request.
+
+**Reservation form fields:**
+- Full Name
+- Phone Number
+- Reservation Date
+- Preferred Time
+- Number of Guests
+- Seating Preference:
+  - Indoor
+  - Outdoor
+  - Rooftop
+- Special Requests
+
+**Reservation workflow:**
+
+1. Customer opens the Reserve a Table modal.
+2. Enters reservation details.
+3. Reviews the generated reservation summary.
+4. Gets a Reservation Request Ready confirmation.
+5. Can select Edit Request to modify details.
+6. Proceeds to WhatsApp with a pre-filled booking message.
+
+This provides a convenient way for customers to communicate their reservation requirements directly through WhatsApp.
+
+### 📱 7. Responsive User Experience
+
+- Responsive web layout.
+- Image-focused editorial sections.
+- Interactive navigation.
+- Swipeable content presentation.
+- Interactive menu browsing.
+- Accessible contact and reservation entry points.
+
+---
+
+## 🔄 Customer Journey
+
+1. Discover Le Vantage through the landing experience.
+2. Explore the café's ambience through the photo gallery.
+3. Browse food and drinks.
+4. Filter the interactive menu by category.
+5. Learn about the venue and its atmosphere.
+6. View the café's location and contact information.
+7. Request a table through the WhatsApp reservation flow.
+
+---
+
+## 🎨 Design Philosophy
+
+The website focuses on an editorial visual experience rather than a conventional restaurant template.
+
+**Design principles:**
+- Premium café and bar branding.
+- Photography-driven storytelling.
+- Clean editorial layouts.
+- Immersive food and ambience presentation.
+- Interactive content sections.
+- Minimal and intuitive navigation.
+- Customer-focused reservation experience.
+
+---
+
+## 🛠️ Project Details
+
+| Category | Details |
+|---|---|
+| Project Name | Le Vantage |
+| Project Type | Café & Bar Website |
+| Domain | Hospitality / Food & Beverage |
+| Focus | Frontend Development & UI/UX |
+| Key Functionality | Interactive Menu & WhatsApp Reservations |
+| Design Approach | Editorial / Visual Storytelling |
+| Deployment | Bolt Hosting |
+| Status | Live |
+
+---
+
+## 🎯 Project Objectives
+
+- Build a distinctive digital identity for a café and bar.
+- Showcase food, drinks and ambience through visual storytelling.
+- Create an interactive menu browsing experience.
+- Simplify table reservation requests.
+- Connect website visitors with the café through WhatsApp, phone and Google Maps.
+- Demonstrate practical frontend development and user experience design.
+
+---
+
+## ⚠️ Disclaimer
+
+This is an independent portfolio and demonstration project.
+
+The website's reservation functionality prepares a booking request and redirects users to WhatsApp with a pre-filled message. It does not imply automated reservation confirmation or a verified WhatsApp Business API integration.
+
+Café information, menu pricing, contact details and other business content should be independently verified before real-world use.
+
+---
+
+## 👨‍💻 Author
+
+**Veera Bhadra Reddy**
+
+- GitHub: [@veerabhadrareddy31-lab](https://github.com/veerabhadrareddy31-lab)
+- LinkedIn: [Veera Bhadra](https://www.linkedin.com/in/veera-bhadra-809b853ba/)
+
+---
+
+**Le Vantage — Discover the space. Enjoy the experience.** 🍸
